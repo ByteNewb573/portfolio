@@ -1,0 +1,189 @@
+{
+  "skills": [
+    {
+      "id": "s_lang_c",
+      "name": "C",
+      "category": "Languages",
+      "level": 85,
+      "iconName": "Code2"
+    },
+    {
+      "id": "s_lang_cpp",
+      "name": "C++",
+      "category": "Languages",
+      "level": 80,
+      "iconName": "Code2"
+    },
+    {
+      "id": "s_lang_java",
+      "name": "Java",
+      "category": "Languages",
+      "level": 85,
+      "iconName": "Code2"
+    },
+    {
+      "id": "s_lang_js",
+      "name": "JavaScript",
+      "category": "Languages",
+      "level": 90,
+      "iconName": "FileCode2"
+    },
+    {
+      "id": "s_lang_py",
+      "name": "Python",
+      "category": "Languages",
+      "level": 85,
+      "iconName": "FileCode2"
+    },
+    {
+      "id": "s1",
+      "name": "React.js",
+      "category": "Frontend",
+      "level": 95,
+      "iconName": "Atom"
+    },
+    {
+      "id": "s_fe_bs",
+      "name": "Bootstrap",
+      "category": "Frontend",
+      "level": 85,
+      "iconName": "Palette"
+    },
+    {
+      "id": "s3",
+      "name": "Tailwind CSS",
+      "category": "Frontend",
+      "level": 95,
+      "iconName": "Palette"
+    },
+    {
+      "id": "s2",
+      "name": "TypeScript",
+      "category": "Frontend",
+      "level": 90,
+      "iconName": "FileCode2"
+    },
+    {
+      "id": "s5",
+      "name": "Node.js / Express",
+      "category": "Backend",
+      "level": 90,
+      "iconName": "Cpu"
+    },
+    {
+      "id": "s_be_flask",
+      "name": "Flask",
+      "category": "Backend",
+      "level": 80,
+      "iconName": "Wind"
+    },
+    {
+      "id": "s6",
+      "name": "GraphQL / REST APIs",
+      "category": "Backend",
+      "level": 88,
+      "iconName": "Network"
+    },
+    {
+      "id": "s_db_sql",
+      "name": "SQL Database",
+      "category": "Database",
+      "level": 85,
+      "iconName": "Database"
+    },
+    {
+      "id": "s8",
+      "name": "MongoDB / Mongoose",
+      "category": "Database",
+      "level": 85,
+      "iconName": "Database"
+    },
+    {
+      "id": "s11",
+      "name": "Git & GitHub",
+      "category": "Tools",
+      "level": 90,
+      "iconName": "GitBranch"
+    },
+    {
+      "id": "s12",
+      "name": "Docker / Containers",
+      "category": "Tools",
+      "level": 80,
+      "iconName": "Container"
+    },
+    {
+      "id": "s13",
+      "name": "AWS / Cloud Services",
+      "category": "Tools",
+      "level": 78,
+      "iconName": "Cloud"
+    },
+    {
+      "id": "s_os_win",
+      "name": "Windows",
+      "category": "Operating Systems",
+      "level": 90,
+      "iconName": "Monitor"
+    },
+    {
+      "id": "s_os_lin",
+      "name": "Linux",
+      "category": "Operating Systems",
+      "level": 85,
+      "iconName": "Terminal"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Recipe Book",
+      "description": "A beautifully crafted digital recipe book application with real-time ingredients scale converter, interactive dietary filters, and custom preparation guides.",
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express"
+      ],
+      "imageUrl": "/images/project_recipe_book.jpg",
+      "githubUrl": "https://github.com/karunadeshmukh/recipe-book",
+      "demoUrl": "#",
+      "featured": true
+    },
+    {
+      "id": "p2",
+      "title": "Fake News Analyzer",
+      "description": "An intelligent AI-powered news curation and verification platform. Leverages machine learning models to detect misinformation, analyze semantic intent, and summarize articles.",
+      "technologies": [
+        "React.js",
+        "Flask",
+        "Python",
+        "Tailwind CSS",
+        "MongoDB"
+      ],
+      "imageUrl": "/images/project_news_analyzer.jpg",
+      "githubUrl": "https://github.com/karunadeshmukh/fake-news-analyzer",
+      "demoUrl": "#",
+      "featured": true
+    },
+    {
+      "id": "p3",
+      "title": "E-commerce shopping app",
+      "description": "A high-performance online storefront featuring animated cart transitions, biometric security simulations, clean category filters, and checkout integration pathways.",
+      "technologies": [
+        "React.js",
+        "Tailwind CSS",
+        "Lucide React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "imageUrl": "/images/project_ecommerce_app.jpg",
+      "githubUrl": "https://github.com/karunadeshmukh/ecommerce-shopping-app",
+      "demoUrl": "#",
+      "featured": true
+    }
+  ],
+  "messages": []
+}
